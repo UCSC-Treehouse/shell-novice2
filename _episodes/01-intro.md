@@ -87,6 +87,8 @@ $
 {: .language-bash}
 
 The shell typically uses `$ ` as the prompt, but may use a different symbol.
+The prompt may come after other information, like your username, the server's address and the directory you're in.
+On the TUBI server, you'll see something like `hcbeale@ip-172-31-26-55:~$ `, with your own username instead of `hcbeale`.
 In the examples for this lesson, we'll show the prompt as `$ `.
 Most importantly:
 when typing commands, either from these lessons or from other sources,
