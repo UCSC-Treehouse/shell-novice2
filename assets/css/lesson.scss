@@ -12,6 +12,7 @@ $color-brand:       #2b3990 !default;
 $color-error:       #bd2c00 !default;
 $color-output:      #303030 !default;
 $color-source:      #360084 !default;
+$color-example:     #00796b !default; // "Code" boxes: examples that are not meant to be run
 
 // blockquotes
 $color-callout:     #f4fd9c !default;
@@ -38,7 +39,14 @@ $color-testimonial: #fc8dc1 !default;
 
 .error  { @include cdSetup($color-error); }
 .output { @include cdSetup($color-output); }
-.source { @include cdSetup($color-source); }
+.source {
+  @include cdSetup($color-example);
+  border-style: dashed;
+  border-left-style: solid;
+  background-color: #f4fbfa;
+
+  .highlight, pre { background-color: #f4fbfa; }
+}
 
 .bash, .language-bash     { @include cdSetup($color-source); }
 .make, .language-make     { @include cdSetup($color-source); }
@@ -64,7 +72,7 @@ $color-testimonial: #fc8dc1 !default;
 
 .error::before  { background-color: #ffebe6; content: "Error"; }
 .output::before { background-color: #efefef; content: "Output"; }
-.source::before { content: "Code"; }
+.source::before { background-color: #d5efec; content: "Code"; }
 .bash::before, .language-bash::before { content: "Bash"; }
 .make::before, .language-make::before { content: "Make"; }
 .matlab::before, .language-matlab::before { content: "Matlab"; }
