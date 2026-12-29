@@ -585,7 +585,7 @@ and created 17 files in the `north-pacific-gyre/2012-07-03` directory described 
 As a quick check, starting from her home directory, Nelle types:
 
 ~~~
-$ cd north-pacific-gyre/2012-07-03
+$ cd ~/data-shell/north-pacific-gyre/2012-07-03
 $ wc -l *.txt
 ~~~
 {: .language-bash}
