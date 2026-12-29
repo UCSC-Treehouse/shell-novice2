@@ -55,7 +55,9 @@ $ pwd
 
 Here,
 the computer's response is `/home/nelle`,
-which is Nelle's **home directory**:
+which is Nelle's **home directory**.
+Your output will show your own username instead of `nelle`.
+Whenever you see `nelle` in a command in this tutorial, replace it with your username.
 
 > ## Home Directory Variation
 >

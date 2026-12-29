@@ -5,12 +5,12 @@ root: .
 ---
 
 ## Connect to the server
-If you need help with this step, please see the section of the TUBI handbook called "Connecting to the TUBI server." 
+If you need help with this step, please see the document [Connecting to the TUBI server](https://docs.google.com/document/d/1_VfImdRW87fR6z6gwST9uc2POu-Gcr-Mqkq5iZ5vnrw/edit). 
 
 ## Download files
 Use the following commands to download some files that are used in this tutorial. These commands won't necessarily make sense right now, but the rest of the tutorial will help you understand how to interpret them.
 
-On the server, run the command `wget https://UCSC-Treehouse.github.io/shell-novice2/data/data-shell.zip` to download the file. It's easiest to copy the command to the server. Press enter once you've pasted it. If you're using Windows and PuTTY, check the handbook for instructions on pasting.
+On the server, run the command `wget https://UCSC-Treehouse.github.io/shell-novice2/data/data-shell.zip` to download the file. It's easiest to copy the command to the server. Press enter once you've pasted it.
    
 After you run the command, you should see something like the following
 ~~~   
@@ -29,7 +29,7 @@ Saving to: ‘data-shell.zip’
 ~~~
 {: .output}
 
-Run the command `unzip -o data-shell.zip` to unzip/extract the file. **If you need help with this step, please reach out on Slack**
+Run the command `unzip -o data-shell.zip` to unzip/extract the file. **If you need help with this step, please reach out on Google Chat**
 
 After you run the unzip command, you'll see many files scroll by, and the end will look something like this
 ~~~   
