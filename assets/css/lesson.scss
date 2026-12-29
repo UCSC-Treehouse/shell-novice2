@@ -309,3 +309,26 @@ kbd {
   .btn { white-space: normal; }
   .btn-primary { margin-left: auto; }
 }
+
+//----------------------------------------
+// Section list, solution labels and "Back to top" link.
+//----------------------------------------
+
+.episode-contents {
+  margin: 20px 0;
+
+  ul { margin: 5px 0 0; }
+  li.subsection { margin-left: 20px; }
+}
+
+.solution > h2:first-child { cursor: pointer; }
+
+.back-to-top {
+  position: fixed;
+  right: 10px;
+  bottom: 10px;
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #fff;
+}
