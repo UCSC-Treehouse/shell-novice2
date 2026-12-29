@@ -1,5 +1,6 @@
 ---
 title: "Introducing the Shell"
+video: "https://drive.google.com/file/d/1gCBnys0qv6ahH-jCWvFRCV575rB5lHOj/view"
 teaching: 5
 exercises: 0
 

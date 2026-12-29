@@ -1,5 +1,6 @@
 ---
 title: "Working With Files and Directories"
+video: "https://drive.google.com/file/d/1z4LEqlMuoZYdnapCTATAJIp5cJESKI32/view"
 teaching: 30
 exercises: 20
 questions:

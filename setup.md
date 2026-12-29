@@ -4,6 +4,8 @@ title: Setup
 root: .
 ---
 
+<p><a href="https://drive.google.com/file/d/1gCBnys0qv6ahH-jCWvFRCV575rB5lHOj/view" target="_blank" rel="noopener">Watch the screencast of Setup and episode 1</a> to see each command being run (sign in with your UCSC account).</p>
+
 ## Connect to the server
 If you need help with this step, please see the document [Connecting to the TUBI server](https://docs.google.com/document/d/1_VfImdRW87fR6z6gwST9uc2POu-Gcr-Mqkq5iZ5vnrw/edit). 
 

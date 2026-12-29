@@ -1,5 +1,6 @@
 ---
 title: "Navigating Files and Directories"
+video: "https://drive.google.com/file/d/1ypd2Cyzae1U37fzhCZHzVI_TWUJtQBbz/view"
 teaching: 30
 exercises: 10
 questions:

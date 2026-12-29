@@ -1,5 +1,6 @@
 ---
 title: "Pipes and Filters"
+video: "https://drive.google.com/file/d/18_zLdrKBAVfnhnJAOI0nSiNU1UDa_WBz/view"
 teaching: 25
 exercises: 10
 questions:

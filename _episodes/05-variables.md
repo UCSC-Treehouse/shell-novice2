@@ -1,5 +1,6 @@
 ---
 title: "Variables"
+video: "https://drive.google.com/file/d/1rjVOAtQ8ovjStLznR_9IQelDv_fUrODL/view"
 teaching: 10
 exercises: 0
 questions:
