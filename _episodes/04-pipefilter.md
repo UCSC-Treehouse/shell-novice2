@@ -31,6 +31,7 @@ The `.pdb` extension indicates that these files are in Protein Data Bank format,
 a simple text format that specifies the type and position of each atom in the molecule.
 
 ~~~
+$ cd ~/data-shell
 $ ls molecules
 ~~~
 {: .language-bash}
@@ -281,7 +282,7 @@ the output of `head` must be the file with the fewest lines.
 > ~~~
 > $ sort -n lengths.txt > lengths.txt
 > ~~~
-> {: .language-bash}
+> {: .source}
 >
 > Doing something like this may give you
 > incorrect results and/or delete
@@ -339,6 +340,7 @@ the output of `head` must be the file with the fewest lines.
 > corresponds to the file `animals-subset.txt`:
 >
 > ~~~
+> $ cd ~/data-shell/data
 > $ head -n 3 animals.txt > animals-subset.txt
 > $ tail -n 2 animals.txt >> animals-subset.txt
 > ~~~
@@ -364,6 +366,7 @@ all those intermediate files make it hard to follow what's going on.
 We can make it easier to understand by running `sort` and `head` together:
 
 ~~~
+$ cd ~/data-shell/molecules
 $ sort -n lengths.txt | head -n 1
 ~~~
 {: .language-bash}
@@ -486,6 +489,7 @@ so that you and other people can put those programs into pipes to multiply their
 > What text passes through each of the pipes and the final redirect in the pipeline below?
 >
 > ~~~
+> $ cd ~/data-shell/data
 > $ cat animals.txt | head -n 5 | tail -n 3 | sort -r > final.txt
 > ~~~
 > {: .language-bash}

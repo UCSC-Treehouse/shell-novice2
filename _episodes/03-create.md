@@ -30,12 +30,13 @@ Let's go back to our `data-shell` directory
 and use `ls -F` to see what it contains:
 
 ~~~
+$ cd ~/data-shell
 $ pwd
 ~~~
 {: .language-bash}
 
 ~~~
-/public/home/nelle/data-shell
+/home/nelle/data-shell
 ~~~
 {: .output}
 
@@ -212,7 +213,7 @@ $ ls
 {: .language-bash}
 
 ~~~
-draft.txt
+chapter_1  draft.txt
 ~~~
 {: .output}
 
@@ -302,7 +303,7 @@ In this case,
 we're moving `thesis/draft.txt` to `thesis/quotes.txt`,
 which has the same effect as renaming the file.
 Sure enough,
-`ls` shows us that `thesis` now contains one file called `quotes.txt`:
+`ls` shows us that `thesis` now contains a file called `quotes.txt` instead of `draft.txt`:
 
 ~~~
 $ ls thesis
@@ -310,7 +311,7 @@ $ ls thesis
 {: .language-bash}
 
 ~~~
-quotes.txt
+chapter_1  my_file.txt  quotes.txt
 ~~~
 {: .output}
 
@@ -336,12 +337,17 @@ $ mv thesis/quotes.txt .
 {: .language-bash}
 
 The effect is to move the file from the directory it was in to the current working directory.
-`ls` now shows us that `thesis` is empty:
+`ls` now shows us that `quotes.txt` is no longer in `thesis`:
 
 ~~~
 $ ls thesis
 ~~~
 {: .language-bash}
+
+~~~
+chapter_1  my_file.txt
+~~~
+{: .output}
 
 Further,
 `ls` with a filename or directory name as an argument only lists that file or directory.
@@ -359,6 +365,8 @@ quotes.txt
 
 > ## Moving Files to a new folder
 >
+> *This is a thought exercise. You don't need to run these commands.*
+>
 > After running the following commands,
 > Jamie realizes that she put the files `sucrose.dat` and `maltose.dat` into the wrong folder. 
 > The files should have been placed in the `raw` folder.
@@ -370,7 +378,7 @@ quotes.txt
 > fructose.dat glucose.dat maltose.dat sucrose.dat
 > $ cd analyzed
 > ~~~
-> {: .language-bash}
+> {: .source}
 >
 > Fill in the blanks to move these files to the `raw/` folder
 > (i.e. the one she forgot to put them in) 
@@ -378,12 +386,12 @@ quotes.txt
 > ~~~
 > $ mv sucrose.dat maltose.dat ____/____
 > ~~~
-> {: .language-bash}
+> {: .source}
 > > ## Solution
 > > ```
 > > $ mv sucrose.dat maltose.dat ../raw
 > > ```
-> > {: .language-bash}
+> > {: .source}
 > > Recall that `..` refers to the parent directory (i.e. one above the current directory)
 > > and that `.` refers to the current directory.
 > {: .solution}
@@ -426,10 +434,10 @@ $ ls thesis thesis_backup
 
 ```
 thesis:
-quotations.txt
+chapter_1  my_file.txt  quotations.txt
 
 thesis_backup:
-quotations.txt
+chapter_1  my_file.txt  quotations.txt
 ```
 {: .output}
 
@@ -460,12 +468,14 @@ quotations.txt
 
 > ## Moving and Copying
 >
+> *This is a thought exercise. You don't need to run these commands.*
+>
 > What is the output of the closing `ls` command in the sequence shown below?
 >
 > ~~~
 > $ pwd
 > ~~~
-> {: .language-bash}
+> {: .source}
 > ~~~
 > /Users/jamie/data
 > ~~~
@@ -473,7 +483,7 @@ quotations.txt
 > ~~~
 > $ ls
 > ~~~
-> {: .language-bash}
+> {: .source}
 > ~~~
 > proteins.dat
 > ~~~
@@ -484,7 +494,7 @@ quotations.txt
 > $ cp recombined/proteins.dat ../proteins-saved.dat
 > $ ls
 > ~~~
-> {: .language-bash}
+> {: .source}
 >
 >
 > 1.   `proteins-saved.dat recombined`
@@ -550,9 +560,9 @@ ls: cannot access 'quotes.txt': No such file or directory
 >
 > > ## Solution
 > > ```
-> > $ rm: remove regular file 'thesis_backup/quotations.txt'? y
+> > rm: remove regular file 'thesis_backup/quotations.txt'? y
 > > ```
-> > {: .language-bash}
+> > {: .source}
 > > The `-i` option will prompt before (every) removal (use <kbd>Y</kbd> to confirm deletion or <kbd>N</kbd> to keep the file).
 > > The Unix shell doesn't have a trash bin, so all the files removed will disappear forever.
 > > By using the `-i` option, we have the chance to check that we are deleting only the files that we want to remove.
@@ -597,6 +607,7 @@ Oftentimes one needs to copy or move several files at once. This can be done by 
 > In the example below, what does `cp` do when given several filenames and a directory name?
 >
 > ~~~
+> $ cd ~/data-shell/data
 > $ mkdir backup
 > $ cp amino-acids.txt animals.txt backup/
 > ~~~
@@ -690,6 +701,8 @@ Oftentimes one needs to copy or move several files at once. This can be done by 
 
 > ## More on Wildcards
 >
+> *This is a thought exercise. You don't need to run these commands.*
+>
 > Sam has a directory containing calibration data, datasets, and descriptions of
 > the datasets:
 >
@@ -714,7 +727,7 @@ Oftentimes one needs to copy or move several files at once. This can be done by 
 >     ├── all_datasets_created_on_a_23rd
 >     └── all_november_files
 > ~~~
-> {: .language-bash}
+> {: .source}
 >
 > Before heading off to another field trip, she wants to back up her data and
 > send some datasets to her colleague Bob. Sam uses the following commands
@@ -726,7 +739,7 @@ Oftentimes one needs to copy or move several files at once. This can be done by 
 > $ cp 2015-____-____ send_to_bob/all_november_files/
 > $ cp ____ send_to_bob/all_datasets_created_on_a_23rd/
 > ~~~
-> {: .language-bash}
+> {: .source}
 >
 > Help Sam by filling in the blanks.
 >
@@ -774,7 +787,7 @@ Oftentimes one needs to copy or move several files at once. This can be done by 
 >         ├── 2015-11-23-dataset2.txt
 >         └── 2015-11-23-dataset_overview.txt
 > ```
-> {: .language-bash}
+> {: .source}
 >
 > > ## Solution
 > > ```
@@ -782,11 +795,13 @@ Oftentimes one needs to copy or move several files at once. This can be done by 
 > > $ cp 2015-11-* send_to_bob/all_november_files/
 > > $ cp *-23-dataset* send_to_bob/all_datasets_created_on_a_23rd/
 > > ```
-> > {: .language-bash}
+> > {: .source}
 > {: .solution}
 {: .challenge}
 
 > ## Organizing Directories and Files
+>
+> *This is a thought exercise. You don't need to run these commands.*
 >
 > Jamie is working on a project and she sees that her files aren't very well
 > organized:
@@ -794,7 +809,7 @@ Oftentimes one needs to copy or move several files at once. This can be done by 
 > ~~~
 > $ ls -F
 > ~~~
-> {: .language-bash}
+> {: .source}
 > ~~~
 > analyzed/  fructose.dat    raw/   sucrose.dat
 > ~~~
@@ -807,7 +822,7 @@ Oftentimes one needs to copy or move several files at once. This can be done by 
 > ~~~
 > $ ls -F
 > ~~~
-> {: .language-bash}
+> {: .source}
 > ~~~
 > analyzed/   raw/
 > ~~~
@@ -815,7 +830,7 @@ Oftentimes one needs to copy or move several files at once. This can be done by 
 > ~~~
 > $ ls analyzed
 > ~~~
-> {: .language-bash}
+> {: .source}
 > ~~~
 > fructose.dat    sucrose.dat
 > ~~~
@@ -825,7 +840,7 @@ Oftentimes one needs to copy or move several files at once. This can be done by 
 > > ```
 > > mv *.dat analyzed
 > > ```
-> > {: .language-bash}
+> > {: .source}
 > > Jamie needs to move her files `fructose.dat` and `sucrose.dat` to the `analyzed` directory.
 > > The shell will expand *.dat to match all .dat files in the current directory.
 > > The `mv` command then moves the list of .dat files to the 'analyzed' directory.
@@ -833,6 +848,8 @@ Oftentimes one needs to copy or move several files at once. This can be done by 
 {: .challenge}
 
 > ## Reproduce a folder structure
+>
+> *This is a thought exercise. You don't need to run these commands.*
 >
 > You're starting a new experiment and would like to duplicate the directory
 > structure from your previous experiment so you can add new data.
@@ -857,7 +874,7 @@ Oftentimes one needs to copy or move several files at once. This can be done by 
 > $ mkdir 2016-05-20/data/processed
 > $ mkdir 2016-05-20/data/raw
 > ~~~
-> {: .language-bash}
+> {: .source}
 > ~~~
 > $ mkdir 2016-05-20
 > $ cd 2016-05-20
@@ -865,24 +882,24 @@ Oftentimes one needs to copy or move several files at once. This can be done by 
 > $ cd data
 > $ mkdir raw processed
 > ~~~
-> {: .language-bash}
+> {: .source}
 > ~~~
 > $ mkdir 2016-05-20/data/raw
 > $ mkdir 2016-05-20/data/processed
 > ~~~
-> {: .language-bash}
+> {: .source}
 > ~~~
 > $ mkdir -p 2016-05-20/data/raw
 > $ mkdir -p 2016-05-20/data/processed
 > ~~~
-> {: .language-bash}
+> {: .source}
 > ~~~
 > $ mkdir 2016-05-20
 > $ cd 2016-05-20
 > $ mkdir data
 > $ mkdir raw processed
 > ~~~
-> {: .language-bash}
+> {: .source}
 > >
 > > ## Solution
 > > The first two sets of commands achieve this objective.

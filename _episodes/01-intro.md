@@ -121,9 +121,13 @@ data-shell  data-shell.zip
 > ~~~
 > {: .language-bash}
 > ~~~
-> ks: command not found
+> Command 'ks' not found, but can be installed with:
+> apt install qdl
+> Please ask your administrator.
 > ~~~
 > {: .output}
+>
+> You can ignore the suggestion to install something. On other computers, the message may just say `ks: command not found`.
 >
 > This might happen if the command was mis-typed or if the program corresponding to that command is not installed.
 {: .callout}
