@@ -2,7 +2,7 @@
   <div class="col-md-1">
   </div>
   <div class="col-md-10">
-    <h1 class="maintitle">{{ page.title }}</h1>
+    <h1 class="maintitle">{% if episode_number > 0 %}Episode {{ episode_number }}: {% endif %}{{ page.title }}</h1>
   </div>
   <div class="col-md-1">
   </div>

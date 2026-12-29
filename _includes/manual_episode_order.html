@@ -98,6 +98,23 @@
   {% assign next_episode  = page.next %}
 {% endif %}
 
+{% comment %}
+    'episode_number' is the position of the current page in the list of
+    episodes, or 0 if the page is not an episode.
+{% endcomment %}
+
+{% assign episode_number = 0 %}
+{% for lesson_episode in lesson_episodes %}
+  {% if site.episode_order %}
+    {% assign episode = site.episodes | where: "slug", lesson_episode | first %}
+  {% else %}
+    {% assign episode = lesson_episode %}
+  {% endif %}
+  {% if episode.url == page.url %}
+    {% assign episode_number = forloop.index %}
+  {% endif %}
+{% endfor %}
+
 <!-- Manual ordering of Extras begins here -->
 
 {% if site.extras_order %}

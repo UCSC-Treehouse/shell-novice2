@@ -294,3 +294,18 @@ kbd {
     white-space: nowrap;
     font-style: normal;
 }
+
+//----------------------------------------
+// Previous and next buttons at the end of each episode.
+//----------------------------------------
+
+.episode-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: space-between;
+  margin: 30px 0;
+
+  .btn { white-space: normal; }
+  .btn-primary { margin-left: auto; }
+}

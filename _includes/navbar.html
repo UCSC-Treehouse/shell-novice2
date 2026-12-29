@@ -58,7 +58,7 @@
             {% else %}
               {% assign episode = lesson_episode %}
             {% endif %}
-            <li><a href="{{ relative_root_path }}{{ episode.url }}">{{ episode.title }}</a></li>
+            <li><a href="{{ relative_root_path }}{{ episode.url }}">{{ forloop.index }}. {{ episode.title }}</a></li>
             {% endfor %}
 	    <li role="separator" class="divider"></li>
             <li><a href="{{ relative_root_path }}{% link aio.md %}">All in one page (Beta)</a></li>

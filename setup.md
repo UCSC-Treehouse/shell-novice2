@@ -45,3 +45,7 @@ After you run the unzip command, you'll see many files scroll by, and the end wi
 
 In the lesson, you will find out how to access the downloaded data files.
 
+{% assign first_episode = site.episodes | first %}
+<div class="episode-buttons">
+  <a class="btn btn-primary btn-lg" href="{{ page.root }}{{ first_episode.url }}">Next: Episode 1: {{ first_episode.title }} &rarr;</a>
+</div>

@@ -15,6 +15,8 @@ need to re-assign it here
     These replace 'page.previous' and 'page.next' objects, correspondingly.
 {% endcomment %}
 
+{% comment %} Small arrows at the top of the page, labeled buttons at the bottom. {% endcomment %}
+{% if include.episode_navbar_title %}
 <div class="row">
   <div class="col-xs-1">
     <h3 class="text-left">
@@ -26,9 +28,7 @@ need to re-assign it here
     </h3>
   </div>
   <div class="col-xs-10">
-    {% if include.episode_navbar_title %}
     <h3 class="maintitle"><a href="{{ relative_root_path }}/">{{ site.title }}</a></h3>
-    {% endif %}
   </div>
   <div class="col-xs-1">
     <h3 class="text-right">
@@ -40,3 +40,17 @@ need to re-assign it here
     </h3>
   </div>
 </div>
+{% else %}
+<div class="episode-buttons">
+  {% if previous_episode %}
+  <a class="btn btn-default btn-lg" href="{{ relative_root_path }}{{ previous_episode.url }}">&larr; Episode {{ episode_number | minus: 1 }}: {{ previous_episode.title }}</a>
+  {% else %}
+  <a class="btn btn-default btn-lg" href="{{ relative_root_path }}{% link setup.md %}">&larr; Setup</a>
+  {% endif %}
+  {% if next_episode %}
+  <a class="btn btn-primary btn-lg" href="{{ relative_root_path }}{{ next_episode.url }}">Next: Episode {{ episode_number | plus: 1 }}: {{ next_episode.title }} &rarr;</a>
+  {% else %}
+  <a class="btn btn-primary btn-lg" href="{{ relative_root_path }}/">Back to the tutorial home page</a>
+  {% endif %}
+</div>
+{% endif %}
