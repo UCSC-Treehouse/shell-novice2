@@ -24,3 +24,7 @@ These lessons will start you on a path towards using these resources effectively
 > the word "file" and either "directory" or "folder" (two common words
 > for the same thing), you're ready for this lesson.
 {: .prereq}
+
+<div class="episode-buttons">
+  <a class="btn btn-primary btn-lg" href="{{ page.root }}{% link setup.md %}">Start here: Setup &rarr;</a>
+</div>

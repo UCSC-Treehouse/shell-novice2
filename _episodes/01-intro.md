@@ -15,6 +15,11 @@ automating repetitive tasks, and its capacity to access networked machines."
 - "The shell's main disadvantages are its primarily textual nature and how
 cryptic its commands and operation can be."
 ---
+> ## Before you start
+>
+> Before you run the commands in this tutorial, complete [Setup]({{ page.root }}{% link setup.md %}) to connect to the server and download the files you'll need.
+{: .prereq}
+
 ### Background
 
 Humans and computers commonly interact in many different ways, such as through a keyboard and mouse, touch screen interfaces, or using speech recognition systems. The most widely used way to interact with personal computers is called a **graphical user interface** (GUI).
